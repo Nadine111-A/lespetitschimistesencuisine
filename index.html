@@ -306,15 +306,18 @@ document.getElementById("f").addEventListener("submit",function(e){
 });
 </script>
 <div id="ck" class="ck" role="dialog" aria-label="Cookies" hidden>
-  <p>🍪 Nous utilisons Google Tag Manager pour mesurer la fréquentation du site. Vous pouvez accepter ou refuser ces cookies de mesure d’audience.</p>
+  <p>🍪 Nous utilisons Google Analytics pour mesurer la fréquentation du site. Vous pouvez accepter ou refuser ces cookies de mesure d’audience.</p>
   <div class="acts"><button class="btn" id="ck-y" type="button">Accepter</button><button class="btn o" id="ck-n" type="button">Refuser</button></div>
 </div>
 <script>
 (function(){
-  var ID="GTM-TK9SD7MN",KEY="cookie-choice",bar=document.getElementById("ck");
+  var ID="G-ZGGGEN3PQS",KEY="cookie-choice",bar=document.getElementById("ck");
   function load(){
-    if(window.__gtm){return;} window.__gtm=1;
-    (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer',ID);
+    if(window.__ga){return;} window.__ga=1;
+    var s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtag/js?id="+ID;document.head.appendChild(s);
+    window.dataLayer=window.dataLayer||[];
+    window.gtag=function(){window.dataLayer.push(arguments);};
+    window.gtag("js",new Date());window.gtag("config",ID);
   }
   function get(){try{return localStorage.getItem(KEY);}catch(e){return null;}}
   function set(v){try{localStorage.setItem(KEY,v);}catch(e){}}
