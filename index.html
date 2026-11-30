@@ -106,6 +106,10 @@ h2::after{content:"";display:block;width:46px;height:5px;border-radius:5px;backg
 .m .pin:nth-child(1) .fr img{transform:translateY(-2.3%) scale(1.5);transform-origin:50% 52%}
 .m .pin:nth-child(9) .fr img{transform:translateY(-4%) scale(1.33);transform-origin:50% 54%}
 .m .pin:nth-child(10) .fr img{transform:scale(1.6);transform-origin:50% 51%}
+.ck{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px));z-index:40;max-width:620px;margin:0 auto;background:var(--card);border:1px solid var(--bd);border-radius:22px;box-shadow:0 12px 40px rgba(0,0,0,.25);padding:16px 18px;display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
+.ck[hidden]{display:none}
+.ck p{margin:0;font-size:14px;flex:1 1 260px}
+.ck .btn{padding:10px 20px}
 </style>
 </head>
 <body>
@@ -268,7 +272,8 @@ h2::after{content:"";display:block;width:46px;height:5px;border-radius:5px;backg
   📍 <a href="https://www.google.com/maps/search/?api=1&query=Le+Nautilus+20+Rue+Jules+Verne+66000+Perpignan" target="_blank" rel="noopener">Le Nautilus, 20 Rue Jules Verne, 66000 Perpignan</a><br>
   📶 Wi-Fi gratuit<br>
   📞 <a href="tel:+33751692971">07 51 69 29 71</a> · ✉️ <a href="mailto:nadinaftim@yahoo.fr">nadinaftim@yahoo.fr</a><br>
-  Retrouvez-nous aussi sur WhatsApp et Facebook : « Les Petits Chimistes en Cuisine ».
+  Retrouvez-nous aussi sur WhatsApp et Facebook : « Les Petits Chimistes en Cuisine ».<br>
+  <a href="#accueil" id="ck-manage">Gérer les cookies</a>
 </footer>
 
 <script>
@@ -299,6 +304,27 @@ document.getElementById("f").addEventListener("submit",function(e){
   if(e.submitter&&e.submitter.value==="mail"){window.location.href="mailto:nadinaftim@yahoo.fr?subject="+encodeURIComponent("Réservation – "+d.get("atelier"))+"&body="+encodeURIComponent(t);}
   else{window.location.href="https://wa.me/33751692971?text="+encodeURIComponent(t);}
 });
+</script>
+<div id="ck" class="ck" role="dialog" aria-label="Cookies" hidden>
+  <p>🍪 Nous utilisons Google Tag Manager pour mesurer la fréquentation du site. Vous pouvez accepter ou refuser ces cookies de mesure d’audience.</p>
+  <div class="acts"><button class="btn" id="ck-y" type="button">Accepter</button><button class="btn o" id="ck-n" type="button">Refuser</button></div>
+</div>
+<script>
+(function(){
+  var ID="GTM-TK9SD7MN",KEY="cookie-choice",bar=document.getElementById("ck");
+  function load(){
+    if(window.__gtm){return;} window.__gtm=1;
+    (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer',ID);
+  }
+  function get(){try{return localStorage.getItem(KEY);}catch(e){return null;}}
+  function set(v){try{localStorage.setItem(KEY,v);}catch(e){}}
+  var c=get();
+  if(c==="yes"){load();}else if(c!=="no"){bar.hidden=false;}
+  document.getElementById("ck-y").onclick=function(){set("yes");bar.hidden=true;load();};
+  document.getElementById("ck-n").onclick=function(){set("no");bar.hidden=true;};
+  var m=document.getElementById("ck-manage");
+  if(m){m.onclick=function(e){e.preventDefault();bar.hidden=false;};}
+})();
 </script>
 </body>
 </html>
