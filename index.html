@@ -377,6 +377,7 @@ document.getElementById("ne").addEventListener("input",function(){
   document.getElementById("age").required=n>0;
   document.getElementById("agestar").style.display=n>0?"":"none";
 });
+function ascii(x){return String(x).normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[’‘]/g,"'").replace(/[–—]/g,"-").replace(/•/g,"-").replace(/œ/g,"oe").replace(/Œ/g,"Oe").replace(/[^\x00-\x7F]/g,"").replace(/ {2,}/g," ");}
 document.getElementById("f").addEventListener("submit",function(e){
   e.preventDefault();
   var d=new FormData(e.target);
@@ -386,8 +387,8 @@ document.getElementById("f").addEventListener("submit",function(e){
     "\n• Âge(s) : "+(d.get("age")||"aucun enfant")+
     "\n• Allergies : "+(d.get("all")||"aucune")+
     "\n• Nom : "+d.get("nom")+"\n• Téléphone : "+d.get("tel")+"\n• Email : "+d.get("mail")+"\nMerci !";
-  if(e.submitter&&e.submitter.value==="mail"){window.location.href="mailto:nadinaftim@yahoo.fr?subject="+encodeURIComponent("Réservation – "+d.get("atelier"))+"&body="+encodeURIComponent(t);}
-  else{window.location.href="https://wa.me/33751692971?text="+encodeURIComponent(t);}
+  if(e.submitter&&e.submitter.value==="mail"){window.location.href="mailto:nadinaftim@yahoo.fr?subject="+encodeURIComponent(ascii("Réservation - "+d.get("atelier")))+"&body="+encodeURIComponent(ascii(t));}
+  else{window.location.href="https://wa.me/33751692971?text="+encodeURIComponent(ascii(t));}
 });
 </script>
 <div id="ck" class="ck" role="dialog" aria-label="Cookies" hidden>
