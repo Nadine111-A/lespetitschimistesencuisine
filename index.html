@@ -474,6 +474,7 @@ h2::after{content:"";display:block;width:46px;height:5px;border-radius:5px;backg
     <div class="vac"><div class="tx">
       <h3>📍 Notre lieu d’accueil</h3>
       <p style="margin:8px 0 0"><a href="https://www.google.com/maps/search/?api=1&amp;query=Le+Nautilus+20+Rue+Jules+Verne+66000+Perpignan" target="_blank" rel="noopener" style="font-weight:700">Le Nautilus, 20 Rue Jules Verne, 66000 Perpignan</a></p>
+      <p style="margin:6px 0 0;color:var(--mut);font-size:15px">Quartier Saint-Martin · Site du Nautilus : <a href="https://le-nautilus.org/" target="_blank" rel="noopener" style="color:var(--acc);font-weight:700">le-nautilus.org</a></p>
       <p style="margin:14px 0 0"><a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=20%20Rue%20Jules%20Verne%2C%2066000%20Perpignan%2C%20France" target="_blank" rel="noopener">🧭 Ouvrir l’itinéraire Google Maps</a></p>
       <h3 style="margin-top:20px">Comment nous retrouver ?</h3>
       <p style="margin:8px 0 0">Vous êtes attendus au Nautilus pour participer à votre atelier scientifique et gourmand.</p>
@@ -519,10 +520,6 @@ h2::after{content:"";display:block;width:46px;height:5px;border-radius:5px;backg
         <label><span>Date et heure souhaitées <b class="rq">*</b></span><input id="autretxt" name="autre" placeholder="ex. samedi 20 décembre, 10 h"></label>
       </div>
       <p id="recap" style="margin:0;font-weight:700"></p>
-      <div id="estim" hidden style="background:color-mix(in srgb,var(--acc) 12%,var(--card));border-radius:14px;padding:12px 16px">
-        <div>💰 Estimation du tarif pour cet atelier : <b id="estim-tot" style="color:var(--acc);font-size:20px"></b></div>
-        <small id="estim-det" style="color:var(--mut)"></small>
-      </div>
       <p class="note">🎨 Chaque atelier est accompagné d’une activité créative.</p>
     </div>
     <div class="r">
@@ -531,6 +528,10 @@ h2::after{content:"";display:block;width:46px;height:5px;border-radius:5px;backg
     </div>
     <label><span>Âge(s) des enfants <b class="rq" id="agestar">*</b> <small>(dès 3 ans)</small></span><input id="age" name="age" placeholder="ex. 7 ans et 9 ans" required pattern=".*\S.*" title="Merci d’indiquer l’âge des enfants"></label>
     <label><span>Allergies alimentaires</span><input name="all" placeholder="aucune"></label>
+    <div id="estim" hidden style="background:color-mix(in srgb,var(--acc) 12%,var(--card));border-radius:14px;padding:12px 16px">
+        <div>💰 Estimation du tarif pour cet atelier : <b id="estim-tot" style="color:var(--acc);font-size:20px"></b></div>
+        <small id="estim-det" style="color:var(--mut)"></small>
+      </div>
     <div class="acts"><button class="btn" type="submit" value="wa">Envoyer par WhatsApp</button><button class="btn o" type="submit" value="mail">Envoyer par email</button></div>
     <div id="okmsg" hidden style="background:color-mix(in srgb,#19b394 16%,var(--card));border:2px solid #19b394;border-radius:14px;padding:14px 16px;font-size:16px"></div>
     <div id="mailfb" hidden style="background:var(--bg);border-radius:14px;padding:14px 16px">
@@ -547,12 +548,42 @@ h2::after{content:"";display:block;width:46px;height:5px;border-radius:5px;backg
 </section>
 </main>
 
+<div class="w" id="mentions-legales" style="padding-bottom:10px">
+  <details id="ml" class="about" style="max-width:none">
+    <summary style="cursor:pointer;font-weight:700;font-size:18px">Mentions légales et politique de confidentialité</summary>
+    <div style="font-size:15px;color:var(--mut);margin-top:12px">
+      <p style="margin:0 0 8px">Conformément à la loi n° 2004-575 du 21 juin 2004 pour la confiance dans l’économie numérique (LCEN), voici l’identité des intervenants dans la réalisation et le suivi de ce site.</p>
+      <h3 style="margin:18px 0 4px;font-size:17px">1. Édition du site</h3>
+      <p style="margin:0 0 8px">Ce site est édité par <b>Nadine Moubayed</b>, intervenante qui anime les ateliers « Les Petits Chimistes en Cuisine » au <b>Nautilus</b>.<br>
+      Lieu des ateliers : Le Nautilus, 20 Rue Jules Verne, 66000 Perpignan.<br>
+      Site du Nautilus : <a href="https://le-nautilus.org/" target="_blank" rel="noopener" style="color:var(--acc);font-weight:700">le-nautilus.org</a></p>
+      <h3 style="margin:18px 0 4px;font-size:17px">2. Directrice de la publication</h3>
+      <p style="margin:0 0 8px">Nadine Moubayed.</p>
+      <h3 style="margin:18px 0 4px;font-size:17px">3. Contact</h3>
+      <p style="margin:0 0 8px">Email : <a href="mailto:nadinaftim@yahoo.fr" style="color:var(--acc);font-weight:700">nadinaftim@yahoo.fr</a><br>Téléphone : <a href="tel:+33751692971" style="color:var(--acc);font-weight:700">07 51 69 29 71</a></p>
+      <h3 style="margin:18px 0 4px;font-size:17px">4. Hébergement</h3>
+      <p style="margin:0 0 8px">Le site est hébergé par GitHub Pages (GitHub, Inc., 88 Colin P. Kelly Jr Street, San Francisco, CA 94107, États-Unis) : <a href="https://pages.github.com" target="_blank" rel="noopener" style="color:var(--acc);font-weight:700">pages.github.com</a>.<br>Le nom de domaine est enregistré auprès d’Infomaniak Network SA (Rue Eugène-Marziano 25, 1227 Les Acacias, Genève, Suisse) : <a href="https://www.infomaniak.com" target="_blank" rel="noopener" style="color:var(--acc);font-weight:700">infomaniak.com</a>.</p>
+      <h3 style="margin:18px 0 4px;font-size:17px">5. Propriété intellectuelle</h3>
+      <p style="margin:0 0 8px">Les Petits Chimistes en Cuisine est propriétaire des droits de propriété intellectuelle, ou détient les droits d’usage, sur les éléments du site : textes, photographies, illustrations, logo et code. Toute reproduction, représentation, modification ou exploitation de tout ou partie du site, par quelque moyen que ce soit, est interdite sans autorisation écrite préalable. Toute exploitation non autorisée peut constituer une contrefaçon, sanctionnée par les articles L.335-2 et suivants du Code de la propriété intellectuelle.</p>
+      <h3 style="margin:18px 0 4px;font-size:17px">6. Informations pratiques</h3>
+      <p style="margin:0 0 8px">Les tarifs, horaires et disponibilités indiqués sur le site sont donnés à titre indicatif. Chaque réservation est confirmée selon la disponibilité de la salle.</p>
+      <h3 style="margin:18px 0 4px;font-size:17px">7. Données personnelles et cookies (RGPD)</h3>
+      <p style="margin:0 0 8px"><b>Données collectées.</b> Lorsque vous envoyez une demande de réservation ou d’anniversaire, nous recueillons : nom, téléphone, adresse email, nombre et âge des participants, date souhaitée et, si vous les indiquez, les allergies alimentaires (nécessaires à la sécurité des ateliers).</p>
+      <p style="margin:0 0 8px"><b>Finalité et base légale.</b> Ces données servent uniquement à répondre à votre demande et à organiser l’atelier (exécution de mesures précontractuelles ou du contrat de réservation). Elles ne sont ni vendues ni utilisées à des fins publicitaires.</p>
+      <p style="margin:0 0 8px"><b>Destinataires.</b> Votre demande est transmise à Les Petits Chimistes en Cuisine par email, au moyen du service FormSubmit, ou par WhatsApp si vous choisissez ce mode d’envoi. Si vous payez en ligne, le paiement est traité sur le site du Nautilus (le-nautilus.org), selon sa propre politique.</p>
+      <p style="margin:0 0 8px"><b>Durée de conservation.</b> Vos données sont conservées le temps nécessaire au traitement de votre demande et au suivi de la réservation.</p>
+      <p style="margin:0 0 8px"><b>Cookies et mesure d’audience.</b> Avec votre accord, via le bandeau affiché à votre arrivée, le site utilise Google Tag Manager pour mesurer sa fréquentation. Aucun cookie de mesure n’est déposé si vous refusez. Vous pouvez modifier votre choix à tout moment avec le lien « Gérer les cookies » en bas de page.</p>
+      <p style="margin:0 0 8px"><b>Vos droits.</b> Vous disposez d’un droit d’accès, de rectification, d’effacement, d’opposition et de limitation concernant vos données. Pour l’exercer, écrivez à <a href="mailto:nadinaftim@yahoo.fr" style="color:var(--acc);font-weight:700">nadinaftim@yahoo.fr</a>. Vous pouvez aussi saisir la CNIL : <a href="https://www.cnil.fr" target="_blank" rel="noopener" style="color:var(--acc);font-weight:700">cnil.fr</a>.</p>
+    </div>
+  </details>
+</div>
+
 <footer>
   <b>Les Petits Chimistes en Cuisine Moléculaire</b><br>
   📍 <a href="https://www.google.com/maps/search/?api=1&query=Le+Nautilus+20+Rue+Jules+Verne+66000+Perpignan" target="_blank" rel="noopener">Le Nautilus, 20 Rue Jules Verne, 66000 Perpignan</a><br>
   📞 <a href="tel:+33751692971">07 51 69 29 71</a> · ✉️ <a href="mailto:nadinaftim@yahoo.fr">nadinaftim@yahoo.fr</a><br>
   Retrouvez-nous aussi sur WhatsApp et Facebook : « Les Petits Chimistes en Cuisine ».<br>
-  <a href="#accueil" id="ck-manage">Gérer les cookies</a>
+  <a href="#accueil" id="ck-manage">Gérer les cookies</a> · <a href="#mentions-legales" id="ml-link">Mentions légales et confidentialité</a><br>© 2026 Les Petits Chimistes en Cuisine
 </footer>
 
 <script>
@@ -626,6 +657,7 @@ function fillAt(){
   fillHr();
 }
 function est(){
+  if(q("cadeau").checked){return null;}
   var t=q("type").value;if(!AT[t]){return null;}
   var it=AT[t][q("atelier").selectedIndex];if(!it||it.length<5){return null;}
   return calcVac(it,q("ne").value,q("na").value);
@@ -647,7 +679,7 @@ document.querySelectorAll("[data-type]").forEach(function(a){
 });
 renderVacLists();
 q("cadeau").addEventListener("change",function(){
-  var on=this.checked;
+  var on=this.checked;showEst();
   q("resa").hidden=on;
   [].forEach.call(q("resa").querySelectorAll("select,input"),function(x){x.disabled=on;});
   q("cadeau-pay").hidden=!on;
@@ -826,6 +858,14 @@ document.getElementById("f").addEventListener("submit",function(e){
   }
   document.getElementById("reset-vacances").addEventListener("click",draw);
   draw();
+})();
+</script>
+<script>
+(function(){
+  var d=document.getElementById("ml"),l=document.getElementById("ml-link");
+  if(!d){return;}
+  if(l){l.addEventListener("click",function(){d.open=true;});}
+  if(location.hash==="#mentions-legales"){d.open=true;}
 })();
 </script>
 <div id="ck" class="ck" role="dialog" aria-label="Cookies" hidden>
