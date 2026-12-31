@@ -66,7 +66,7 @@
    "name": "À partir de quel âge les enfants peuvent-ils participer aux ateliers ?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Nos ateliers scientifiques et gourmands sont accessibles dès 3 ans. Les expériences sont adaptées à chaque âge, et chaque enfant participe avec un adulte accompagnateur : le tarif duo comprend 1 parent et 1 enfant."
+    "text": "Nos ateliers scientifiques et gourmands sont accessibles dès 3 ans. Les enfants de 3 à 11 ans doivent être accompagnés d’au moins un adulte qui participe à l’atelier. Les expériences sont adaptées à chaque âge."
    }
   },
   {
@@ -75,6 +75,62 @@
    "acceptedAnswer": {
     "@type": "Answer",
     "text": "Oui, les ateliers sont proposés sur réservation et les places sont limitées. Vous pouvez réserver avec le formulaire de ce site, par WhatsApp ou par téléphone au 07 51 69 29 71, ou par email."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Combien de personnes faut-il au minimum pour réserver ? Les adultes peuvent-ils venir seuls ?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "La réservation est possible à partir de deux participants : deux adultes, deux adolescents ou un duo adulte-adolescent, par exemple. Deux adultes peuvent parfaitement participer ensemble, sans obligation de venir avec un enfant. Les réservations individuelles ne sont pas proposées. Pour les enfants de 3 à 11 ans, la présence d’au moins un adulte accompagnateur participant à l’atelier est obligatoire."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Est-ce que les expériences sont vraiment scientifiques ?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Oui, absolument ! Nos ateliers associent la science et la cuisine de manière amusante et interactive. Les participants réalisent de véritables expériences scientifiques tout en préparant des créations culinaires. Nous expliquons les propriétés des ingrédients et des matériaux utilisés, leur rôle et les phénomènes scientifiques observés : gélification, changement de couleur, réactions chimiques, textures, mousses et bien d’autres découvertes. Les explications et les expériences sont adaptées à l’âge des participants pour que chacun puisse comprendre, apprendre et s’amuser à son rythme."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Est-ce que les enfants utilisent du matériel de laboratoire ?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Oui ! Nos ateliers mélangent un peu l’univers du laboratoire et celui de la cuisine. Les enfants découvrent certains équipements de laboratoire et utilisent également des ustensiles de cuisine pour réaliser leurs expériences. Ils deviennent de véritables petits chimistes en manipulant, observant, expérimentant et créant dans un environnement adapté."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Est-ce que les ateliers sont adaptés aux enfants timides ?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Oui, tout à fait ! Nos ateliers sont pensés pour accueillir tous les enfants, y compris les plus timides. Grâce aux expériences en petit groupe, aux manipulations et aux activités créatives, les enfants sont encouragés à participer progressivement, à poser des questions, à exprimer leurs idées et à partager leurs découvertes. Ces moments peuvent les aider à prendre confiance en eux, à communiquer avec les autres et à s’ouvrir progressivement, sans pression."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Est-ce qu’un enfant peut venir avec son frère ou sa sœur ?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Bien sûr ! Les frères et sœurs sont les bienvenus. C’est même une belle occasion de découvrir, expérimenter et créer ensemble. Les parents et les grands-parents peuvent également participer pour partager cette expérience en famille."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Est-ce que les enfants repartent avec leurs créations ?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Oui ! Les participants peuvent repartir avec leurs créations lorsqu’elles sont prévues pour être emportées. Ils gardent ainsi un souvenir concret de leur expérience scientifique et gourmande."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Est-ce que vous proposez des ateliers pour les adolescents ?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Oui ! Nos ateliers peuvent également accueillir les adolescents. Les expériences et les explications sont adaptées à leur âge, avec des découvertes scientifiques plus approfondies selon les activités proposées. Les adolescents peuvent venir entre eux ou partager l’expérience avec leurs parents et grands-parents."
    }
   },
   {
@@ -197,14 +253,32 @@ h2::after{content:"";display:block;width:46px;height:5px;border-radius:5px;backg
 [hidden]{display:none!important}
 .pl b{white-space:normal;text-align:right}
 .pl b span{display:block;font-size:13px}
-.sim-at{background:var(--bg);border-radius:16px;padding:14px;margin:10px 0}
-.sim-at label.choix{display:flex;flex-direction:row;align-items:center;gap:10px;font-weight:700;font-size:16px}
-.sim-at input[type=checkbox]{width:20px;height:20px;flex:none}
-.sim-at input[type=number]{width:90px}
-.sim-at label{margin-top:8px}
-.sim-tot{margin-top:16px;padding:16px;border-radius:16px;text-align:center;background:color-mix(in srgb,var(--acc) 12%,var(--card))}
-.sim-tot strong{display:block;font-size:30px;color:var(--acc)}
-.sim-l{display:flex;justify-content:space-between;gap:12px;font-size:14px;margin:6px 0;text-align:left}
+#cb-open{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:35;width:72px;height:72px;border-radius:50%;border:0;padding:0;background:var(--card);box-shadow:0 8px 26px rgba(0,0,0,.28);transition:transform .2s}
+#cb-open:hover{transform:scale(1.07)}
+#cb-open svg{width:100%;height:100%;display:block;border-radius:50%}
+#cb-open .cb-tip{position:absolute;right:78px;top:14px;white-space:nowrap;background:var(--acc);color:#fff;font-weight:700;font-size:13px;padding:7px 12px;border-radius:14px 14px 4px 14px;box-shadow:var(--sh)}
+#cb-panel{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:36;width:min(390px,calc(100vw - 20px));height:min(600px,calc(100vh - 40px));display:flex;flex-direction:column;background:var(--card);border-radius:22px;box-shadow:0 16px 50px rgba(0,0,0,.35);overflow:hidden;border:1px solid var(--bd)}
+#cb-panel[hidden]{display:none}
+.cb-head{display:flex;align-items:center;gap:10px;padding:10px 12px;background:linear-gradient(135deg,var(--acc),#ff7a45);color:#fff}
+.cb-head small{display:block;font-size:12px;opacity:.92;line-height:1.3}
+.cb-head b{font-size:16px}
+#cb-av{width:46px;height:46px;border-radius:50%;background:#fff;flex:none;overflow:hidden}
+#cb-av svg{width:100%;height:100%;display:block}
+#cb-close{margin-left:auto;background:rgba(255,255,255,.2);color:#fff;border:0;border-radius:50%;width:32px;height:32px;font-size:16px;flex:none}
+#cb-msgs{flex:1;overflow-y:auto;padding:12px;display:flex;flex-direction:column;gap:8px;background:var(--bg)}
+.cb-m{max-width:88%;padding:9px 13px;border-radius:16px;font-size:15px;line-height:1.45}
+.cb-m.bot{background:var(--card);border:1px solid var(--bd);border-bottom-left-radius:4px;align-self:flex-start}
+.cb-m.me{background:var(--acc);color:#fff;border-bottom-right-radius:4px;align-self:flex-end}
+.cb-m a{color:var(--acc);font-weight:700}
+#cb-qr{display:flex;flex-wrap:wrap;gap:6px;padding:8px 10px;max-height:132px;overflow-y:auto;border-top:1px solid var(--bd);background:var(--card)}
+.cb-q{border:2px solid var(--acc);background:transparent;color:var(--acc);font-weight:700;font-size:13px;border-radius:999px;padding:6px 12px}
+.cb-q:hover{background:var(--acc);color:#fff}
+.cb-in{display:flex;gap:8px;padding:8px 10px;border-top:1px solid var(--bd);background:var(--card)}
+.cb-in input{flex:1;font-size:16px;padding:10px 12px;border-radius:999px}
+#cb-send{width:42px;height:42px;border-radius:50%;border:0;background:var(--acc);color:#fff;font-size:16px;flex:none}
+.cb-up #cb-open,.cb-up #cb-panel{bottom:calc(112px + env(safe-area-inset-bottom,0px))}
+.cb-up #cb-panel{height:min(600px,calc(100vh - 140px))}
+@media(max-width:520px){.cb-up #cb-open,.cb-up #cb-panel{bottom:calc(150px + env(safe-area-inset-bottom,0px))}}
 </style>
 </head>
 <body>
@@ -340,17 +414,6 @@ h2::after{content:"";display:block;width:46px;height:5px;border-radius:5px;backg
       <p style="margin:14px 0 0"><a class="btn" href="#reserver" data-type="halloween">🎃 Je réserve mon atelier d’Halloween !</a></p>
     </div></div>
   </div>
-  <div id="simulateur-vacances" class="about" style="max-width:none;margin-top:20px">
-    <h3 style="margin:0 0 6px">🧮 Calculez votre budget vacances</h3>
-    <p style="margin:0 0 10px;color:var(--mut)">Sélectionnez les ateliers qui vous intéressent et indiquez le nombre de participants pour chacun.</p>
-    <div id="liste-ateliers"></div>
-    <div class="sim-tot">
-      <div>Estimation de votre budget</div>
-      <strong id="total-vacances">0 €</strong>
-      <div id="detail-vacances" aria-live="polite">Sélectionnez au moins un atelier.</div>
-    </div>
-    <div class="acts" style="margin-top:14px"><button type="button" class="btn o" id="reset-vacances">Réinitialiser</button></div>
-  </div>
 </section>
 
 <section id="anniversaire">
@@ -462,8 +525,15 @@ h2::after{content:"";display:block;width:46px;height:5px;border-radius:5px;backg
 
 <section id="faq">
   <h2>Questions fréquentes</h2>
-  <details class="about" style="max-width:780px;margin:0 0 10px"><summary style="cursor:pointer;font-weight:700">À partir de quel âge les enfants peuvent-ils participer aux ateliers ?</summary><p style="margin:10px 0 0;color:var(--mut)">Nos ateliers scientifiques et gourmands sont accessibles dès 3 ans. Les expériences sont adaptées à chaque âge, et chaque enfant participe avec un adulte accompagnateur : le tarif duo comprend 1 parent et 1 enfant.</p></details>
+  <details class="about" style="max-width:780px;margin:0 0 10px"><summary style="cursor:pointer;font-weight:700">À partir de quel âge les enfants peuvent-ils participer aux ateliers ?</summary><p style="margin:10px 0 0;color:var(--mut)">Nos ateliers scientifiques et gourmands sont accessibles dès 3 ans. Les enfants de 3 à 11 ans doivent être accompagnés d’au moins un adulte qui participe à l’atelier. Les expériences sont adaptées à chaque âge.</p></details>
   <details class="about" style="max-width:780px;margin:0 0 10px"><summary style="cursor:pointer;font-weight:700">Faut-il réserver à l’avance ?</summary><p style="margin:10px 0 0;color:var(--mut)">Oui, les ateliers sont proposés sur réservation et les places sont limitées. Vous pouvez réserver avec le formulaire de ce site, par WhatsApp ou par téléphone au 07 51 69 29 71, ou par email.</p></details>
+  <details class="about" style="max-width:780px;margin:0 0 10px"><summary style="cursor:pointer;font-weight:700">Combien de personnes faut-il au minimum pour réserver ? Les adultes peuvent-ils venir seuls ?</summary><p style="margin:10px 0 0;color:var(--mut)">La réservation est possible à partir de deux participants : deux adultes, deux adolescents ou un duo adulte-adolescent, par exemple. Deux adultes peuvent parfaitement participer ensemble, sans obligation de venir avec un enfant. Les réservations individuelles ne sont pas proposées.</p><p style="margin:10px 0 0;color:var(--mut)">Pour les enfants de 3 à 11 ans, la présence d’au moins un adulte accompagnateur participant à l’atelier est obligatoire.</p></details>
+  <details class="about" style="max-width:780px;margin:0 0 10px"><summary style="cursor:pointer;font-weight:700">Est-ce que les expériences sont vraiment scientifiques ?</summary><p style="margin:10px 0 0;color:var(--mut)">Oui, absolument ! Nos ateliers associent la science et la cuisine de manière amusante et interactive. Les participants réalisent de véritables expériences scientifiques tout en préparant des créations culinaires.</p><p style="margin:10px 0 0;color:var(--mut)">Nous expliquons les propriétés des ingrédients et des matériaux utilisés, leur rôle et les phénomènes scientifiques observés : gélification, changement de couleur, réactions chimiques, textures, mousses et bien d’autres découvertes.</p><p style="margin:10px 0 0;color:var(--mut)">Les explications et les expériences sont adaptées à l’âge des participants pour que chacun puisse comprendre, apprendre et s’amuser à son rythme.</p></details>
+  <details class="about" style="max-width:780px;margin:0 0 10px"><summary style="cursor:pointer;font-weight:700">Est-ce que les enfants utilisent du matériel de laboratoire ?</summary><p style="margin:10px 0 0;color:var(--mut)">Oui ! Nos ateliers mélangent un peu l’univers du laboratoire et celui de la cuisine. Les enfants découvrent certains équipements de laboratoire et utilisent également des ustensiles de cuisine pour réaliser leurs expériences.</p><p style="margin:10px 0 0;color:var(--mut)">Ils deviennent de véritables petits chimistes en manipulant, observant, expérimentant et créant dans un environnement adapté.</p></details>
+  <details class="about" style="max-width:780px;margin:0 0 10px"><summary style="cursor:pointer;font-weight:700">Est-ce que les ateliers sont adaptés aux enfants timides ?</summary><p style="margin:10px 0 0;color:var(--mut)">Oui, tout à fait ! Nos ateliers sont pensés pour accueillir tous les enfants, y compris les plus timides.</p><p style="margin:10px 0 0;color:var(--mut)">Grâce aux expériences en petit groupe, aux manipulations et aux activités créatives, les enfants sont encouragés à participer progressivement, à poser des questions, à exprimer leurs idées et à partager leurs découvertes.</p><p style="margin:10px 0 0;color:var(--mut)">Ces moments peuvent les aider à prendre confiance en eux, à communiquer avec les autres et à s’ouvrir progressivement, sans pression.</p></details>
+  <details class="about" style="max-width:780px;margin:0 0 10px"><summary style="cursor:pointer;font-weight:700">Est-ce qu’un enfant peut venir avec son frère ou sa sœur ?</summary><p style="margin:10px 0 0;color:var(--mut)">Bien sûr ! Les frères et sœurs sont les bienvenus. C’est même une belle occasion de découvrir, expérimenter et créer ensemble.</p><p style="margin:10px 0 0;color:var(--mut)">Les parents et les grands-parents peuvent également participer pour partager cette expérience en famille.</p></details>
+  <details class="about" style="max-width:780px;margin:0 0 10px"><summary style="cursor:pointer;font-weight:700">Est-ce que les enfants repartent avec leurs créations ?</summary><p style="margin:10px 0 0;color:var(--mut)">Oui ! Les participants peuvent repartir avec leurs créations lorsqu’elles sont prévues pour être emportées. Ils gardent ainsi un souvenir concret de leur expérience scientifique et gourmande.</p></details>
+  <details class="about" style="max-width:780px;margin:0 0 10px"><summary style="cursor:pointer;font-weight:700">Est-ce que vous proposez des ateliers pour les adolescents ?</summary><p style="margin:10px 0 0;color:var(--mut)">Oui ! Nos ateliers peuvent également accueillir les adolescents. Les expériences et les explications sont adaptées à leur âge, avec des découvertes scientifiques plus approfondies selon les activités proposées.</p><p style="margin:10px 0 0;color:var(--mut)">Les adolescents peuvent venir entre eux ou partager l’expérience avec leurs parents et grands-parents.</p></details>
   <details class="about" style="max-width:780px;margin:0 0 10px"><summary style="cursor:pointer;font-weight:700">Organisez-vous des anniversaires pour enfants à Perpignan ?</summary><p style="margin:10px 0 0;color:var(--mut)">Oui ! Nous proposons une formule anniversaire de 3 heures au Nautilus (20 rue Jules Verne, Perpignan), dès 150 € pour 6 participants, avec un atelier de cuisine, une activité manuelle et des jeux collectifs. Thèmes au choix : l’école des petits sorciers, le laboratoire des Petits Chimistes ou le royaume des fées.</p></details>
 </section>
 
@@ -490,6 +560,20 @@ h2::after{content:"";display:block;width:46px;height:5px;border-radius:5px;backg
 <section id="reserver">
   <h2>Réserver</h2>
   <p class="sub">Votre demande est rédigée pour vous : envoyez-la par WhatsApp ou par email.</p>
+  <div class="about" style="max-width:680px;margin:0 0 16px">
+    <h3 style="margin:0 0 8px">Conditions de réservation</h3>
+    <p style="margin:0 0 6px">Nos ateliers sont conçus pour être partagés et se réservent pour <b>deux participants minimum</b>. Vous pouvez venir :</p>
+    <ul style="margin:6px 0 0;padding-left:20px;color:var(--mut)">
+      <li>à deux adultes ;</li>
+      <li>à deux adolescents ;</li>
+      <li>en duo adulte-adolescent ;</li>
+      <li>en duo parent-enfant ;</li>
+      <li>en famille avec les parents, les grands-parents, les enfants et les petits-enfants.</li>
+    </ul>
+    <p style="margin:10px 0 0"><b>Important :</b> les enfants de 3 à 11 ans doivent obligatoirement être accompagnés d’au moins un adulte participant à l’atelier. Les inscriptions individuelles ne sont pas acceptées.</p>
+    <p style="margin:8px 0 0">Nous encourageons particulièrement les familles à venir partager cette expérience scientifique et gourmande entre générations ! 🧪👨‍👩‍👧‍👦</p>
+  </div>
+  
   <form id="f">
     <label style="display:flex;gap:10px;align-items:center;font-weight:700;background:var(--bg);border-radius:14px;padding:12px 14px"><input type="checkbox" name="cadeau" id="cadeau" style="width:20px;height:20px;flex:none"><span>🎁 Option carte cadeau : j’offre un atelier <small>(paiement direct sur la page du Nautilus)</small></span></label>
     <div id="cadeau-pay" hidden style="background:var(--bg);border-radius:14px;padding:14px 16px">
@@ -526,6 +610,7 @@ h2::after{content:"";display:block;width:46px;height:5px;border-radius:5px;backg
       <label><span>Adultes et participants de plus de 12 ans <b class="rq">*</b> <small>(parent accompagnateur compris)</small></span><input type="number" name="na" id="na" min="1" value="1" required></label>
       <label><span>Enfants de 3 à 12 ans <b class="rq">*</b> <small>(0 si aucun enfant)</small></span><input type="number" name="ne" id="ne" min="0" value="1" required></label>
     </div>
+    <p class="note">Minimum 2 participants. Les enfants de 3 à 11 ans doivent être accompagnés d’au moins un adulte participant à l’atelier.</p>
     <label><span>Âge(s) des enfants <b class="rq" id="agestar">*</b> <small>(dès 3 ans)</small></span><input id="age" name="age" placeholder="ex. 7 ans et 9 ans" required pattern=".*\S.*" title="Merci d’indiquer l’âge des enfants"></label>
     <label><span>Allergies alimentaires</span><input name="all" placeholder="aucune"></label>
     <div id="estim" hidden style="background:color-mix(in srgb,var(--acc) 12%,var(--card));border-radius:14px;padding:12px 16px">
@@ -561,13 +646,11 @@ h2::after{content:"";display:block;width:46px;height:5px;border-radius:5px;backg
       <p style="margin:0 0 8px">Nadine Moubayed.</p>
       <h3 style="margin:18px 0 4px;font-size:17px">3. Contact</h3>
       <p style="margin:0 0 8px">Email : <a href="mailto:nadinaftim@yahoo.fr" style="color:var(--acc);font-weight:700">nadinaftim@yahoo.fr</a><br>Téléphone : <a href="tel:+33751692971" style="color:var(--acc);font-weight:700">07 51 69 29 71</a></p>
-      <h3 style="margin:18px 0 4px;font-size:17px">4. Hébergement</h3>
-      <p style="margin:0 0 8px">Le site est hébergé par GitHub Pages (GitHub, Inc., 88 Colin P. Kelly Jr Street, San Francisco, CA 94107, États-Unis) : <a href="https://pages.github.com" target="_blank" rel="noopener" style="color:var(--acc);font-weight:700">pages.github.com</a>.<br>Le nom de domaine est enregistré auprès d’Infomaniak Network SA (Rue Eugène-Marziano 25, 1227 Les Acacias, Genève, Suisse) : <a href="https://www.infomaniak.com" target="_blank" rel="noopener" style="color:var(--acc);font-weight:700">infomaniak.com</a>.</p>
-      <h3 style="margin:18px 0 4px;font-size:17px">5. Propriété intellectuelle</h3>
+      <h3 style="margin:18px 0 4px;font-size:17px">4. Propriété intellectuelle</h3>
       <p style="margin:0 0 8px">Les Petits Chimistes en Cuisine est propriétaire des droits de propriété intellectuelle, ou détient les droits d’usage, sur les éléments du site : textes, photographies, illustrations, logo et code. Toute reproduction, représentation, modification ou exploitation de tout ou partie du site, par quelque moyen que ce soit, est interdite sans autorisation écrite préalable. Toute exploitation non autorisée peut constituer une contrefaçon, sanctionnée par les articles L.335-2 et suivants du Code de la propriété intellectuelle.</p>
-      <h3 style="margin:18px 0 4px;font-size:17px">6. Informations pratiques</h3>
+      <h3 style="margin:18px 0 4px;font-size:17px">5. Informations pratiques</h3>
       <p style="margin:0 0 8px">Les tarifs, horaires et disponibilités indiqués sur le site sont donnés à titre indicatif. Chaque réservation est confirmée selon la disponibilité de la salle.</p>
-      <h3 style="margin:18px 0 4px;font-size:17px">7. Données personnelles et cookies (RGPD)</h3>
+      <h3 style="margin:18px 0 4px;font-size:17px">6. Données personnelles et cookies (RGPD)</h3>
       <p style="margin:0 0 8px"><b>Données collectées.</b> Lorsque vous envoyez une demande de réservation ou d’anniversaire, nous recueillons : nom, téléphone, adresse email, nombre et âge des participants, date souhaitée et, si vous les indiquez, les allergies alimentaires (nécessaires à la sécurité des ateliers).</p>
       <p style="margin:0 0 8px"><b>Finalité et base légale.</b> Ces données servent uniquement à répondre à votre demande et à organiser l’atelier (exécution de mesures précontractuelles ou du contrat de réservation). Elles ne sont ni vendues ni utilisées à des fins publicitaires.</p>
       <p style="margin:0 0 8px"><b>Destinataires.</b> Votre demande est transmise à Les Petits Chimistes en Cuisine par email, au moyen du service FormSubmit, ou par WhatsApp si vous choisissez ce mode d’envoi. Si vous payez en ligne, le paiement est traité sur le site du Nautilus (le-nautilus.org), selon sa propre politique.</p>
@@ -663,6 +746,8 @@ function est(){
   return calcVac(it,q("ne").value,q("na").value);
 }
 function showEst(){
+  var tot=(parseInt(q("na").value,10)||0)+(parseInt(q("ne").value,10)||0);
+  q("na").setCustomValidity((!q("cadeau").checked&&tot<2)?"Il faut au minimum 2 participants : les inscriptions individuelles ne sont pas acceptées.":"");
   var r=est(),b=q("estim");
   if(!r){b.hidden=true;return;}
   b.hidden=false;q("estim-tot").textContent=r.tot+" €";q("estim-det").textContent=vacDetail(r);
@@ -818,54 +903,107 @@ document.getElementById("f").addEventListener("submit",function(e){
 </script>
 <script>
 (function(){
-  var L=document.getElementById("liste-ateliers"),T=document.getElementById("total-vacances"),D=document.getElementById("detail-vacances");
-  if(!L||typeof VAC==="undefined"){return;}
-  var A=[];
-  ["noel","halloween"].forEach(function(k){VAC[k].forEach(function(x){A.push({c:k,it:vacItem(x),n:x.n,d:x.d,e:x.e,p:x.p});});});
-  function esc(x){return x.replace(/&/g,"&amp;");}
-  function bloc(a,i){
-    return '<div class="sim-at" data-i="'+i+'"><label class="choix"><input type="checkbox" class="actif">'+esc(a.n)+'</label>'+
-    '<div class="leg" style="font-size:13px;color:var(--mut);margin:6px 0 0">Duo : '+a.d+' € · Enfant supplémentaire (3 à 12 ans) : '+a.e+' € · Participant supplémentaire (+12 ans) : '+a.p+' €</div>'+
-    '<div class="par" hidden><label>Nombre d’enfants de 3 à 12 ans :</label><input type="number" class="enf" min="0" step="1" value="1">'+
-    '<label>Participants de plus de 12 ans (adultes et ados), parent accompagnateur compris :</label><input type="number" class="adu" min="1" step="1" value="1">'+
-    '<p class="res" style="font-size:13px;color:var(--mut);margin:8px 0 0"></p></div></div>';
-  }
-  function draw(){
-    var h="";
-    [["noel","🎄 Ateliers de Noël"],["halloween","🎃 Ateliers d’Halloween"]].forEach(function(g){
-      h+='<h4 style="margin:14px 0 4px">'+g[1]+'</h4>';
-      A.forEach(function(a,i){if(a.c===g[0]){h+=bloc(a,i);}});
-    });
-    L.innerHTML=h;
-    [].forEach.call(L.querySelectorAll(".sim-at"),function(b){
-      var c=b.querySelector(".actif"),p=b.querySelector(".par");
-      c.addEventListener("change",function(){p.hidden=!c.checked;calc();});
-      [].forEach.call(b.querySelectorAll("input[type=number]"),function(x){x.addEventListener("input",calc);});
-    });
-    calc();
-  }
-  function calc(){
-    var sum=0,rows=[];
-    [].forEach.call(L.querySelectorAll(".sim-at"),function(b){
-      if(!b.querySelector(".actif").checked){return;}
-      var a=A[+b.getAttribute("data-i")],r=calcVac(a.it,b.querySelector(".enf").value,b.querySelector(".adu").value);
-      sum+=r.tot;
-      b.querySelector(".res").textContent=vacDetail(r)+" = "+r.tot+" €";
-      rows.push('<div class="sim-l"><span>'+esc(a.n)+'</span><strong>'+r.tot+' €</strong></div>');
-    });
-    T.textContent=sum+" €";
-    D.innerHTML=rows.length?rows.join(""):"Sélectionnez au moins un atelier.";
-  }
-  document.getElementById("reset-vacances").addEventListener("click",draw);
-  draw();
-})();
-</script>
-<script>
-(function(){
   var d=document.getElementById("ml"),l=document.getElementById("ml-link");
   if(!d){return;}
   if(l){l.addEventListener("click",function(){d.open=true;});}
   if(location.hash==="#mentions-legales"){d.open=true;}
+})();
+</script>
+<button type="button" id="cb-open" aria-label="Ouvrir l’assistant des Petits Chimistes" aria-expanded="false"></button>
+<div id="cb-panel" role="dialog" aria-label="Assistant des Petits Chimistes" hidden>
+  <div class="cb-head"><span id="cb-av"></span><div><b>Le Petit Chimiste</b><small>Je vous aide à vous inscrire et je réponds à vos questions</small></div><button type="button" id="cb-close" aria-label="Fermer">✕</button></div>
+  <div id="cb-msgs" aria-live="polite"></div>
+  <div id="cb-qr"></div>
+  <div class="cb-in"><input id="cb-in" type="text" placeholder="Écrivez votre question…" autocomplete="off" aria-label="Votre question"><button type="button" id="cb-send" aria-label="Envoyer">➤</button></div>
+</div>
+<script>
+(function(){
+  function $(i){return document.getElementById(i);}
+  var btn=$("cb-open"),panel=$("cb-panel"),msgs=$("cb-msgs"),qr=$("cb-qr"),inp=$("cb-in");
+  if(!btn){return;}
+  var AV='<svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Le Petit Chimiste avec ses lunettes de protection et sa toque"><rect width="120" height="120" fill="#fff4e0"/><path d="M14 120c0-26 20-38 46-38s46 12 46 38z" fill="#fff" stroke="#c9c2ba" stroke-width="2"/><path d="M48 82l12 16 12-16" fill="#7c4dff"/><circle cx="60" cy="62" r="25" fill="#f6c9a0"/><path d="M33 40h54v14H33z" fill="#fff" stroke="#c9c2ba" stroke-width="2"/><circle cx="41" cy="30" r="13" fill="#fff" stroke="#c9c2ba" stroke-width="2"/><circle cx="60" cy="24" r="15" fill="#fff" stroke="#c9c2ba" stroke-width="2"/><circle cx="79" cy="30" r="13" fill="#fff" stroke="#c9c2ba" stroke-width="2"/><path d="M33 40h54v14H33z" fill="#fff"/><path d="M35 62h-9M85 62h9" stroke="#2a6f97" stroke-width="5" stroke-linecap="round"/><circle cx="48" cy="62" r="10" fill="#bfe6f5" fill-opacity=".75" stroke="#2a6f97" stroke-width="3.5"/><circle cx="72" cy="62" r="10" fill="#bfe6f5" fill-opacity=".75" stroke="#2a6f97" stroke-width="3.5"/><path d="M58 62h4" stroke="#2a6f97" stroke-width="3.5"/><circle cx="48" cy="63" r="3.2" fill="#231d1a"/><circle cx="72" cy="63" r="3.2" fill="#231d1a"/><path d="M50 76q10 9 20 0" fill="none" stroke="#a3522f" stroke-width="3" stroke-linecap="round"/><path d="M96 88h10l6 18a5 5 0 0 1-5 7H95a5 5 0 0 1-5-7z" fill="#ff9568" opacity=".95"/><path d="M96 88h10" stroke="#8a8078" stroke-width="3"/></svg>';
+  btn.innerHTML=AV+'<span class="cb-tip">Une question ? 💬</span>';
+  $("cb-av").innerHTML=AV;
+  var WA="https://wa.me/33751692971",PAY="https://le-nautilus.org/agenda/stages-ateliers-ponctuels/";
+  function norm(x){return String(x).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"");}
+  function esc(x){return String(x).replace(/&/g,"&amp;").replace(/</g,"&lt;");}
+  function say(h,who){var d=document.createElement("div");d.className="cb-m "+(who||"bot");d.innerHTML=h;msgs.appendChild(d);msgs.scrollTop=msgs.scrollHeight;}
+  function choices(list){
+    qr.innerHTML="";
+    list.forEach(function(c){var b=document.createElement("button");b.type="button";b.className="cb-q";b.textContent=c[0];b.addEventListener("click",function(){say(esc(c[0]),"me");c[1]();});qr.appendChild(b);});
+  }
+  function lines(a){return a.join("<br>");}
+  function again(t){say(t||"Puis-je vous aider pour autre chose ?");choices(MENU);}
+  function goForm(type,name){
+    var t=$("type");t.value=type;t.dispatchEvent(new Event("change",{bubbles:true}));
+    if(name){var a=$("atelier");a.value=name;a.dispatchEvent(new Event("change",{bubbles:true}));}
+    $("reserver").scrollIntoView({behavior:"smooth"});
+  }
+  function close(){panel.hidden=true;btn.hidden=false;btn.setAttribute("aria-expanded","false");}
+  function open(){
+    panel.hidden=false;btn.hidden=true;btn.setAttribute("aria-expanded","true");
+    if(!msgs.childNodes.length){say("Bonjour ! Je suis <b>le Petit Chimiste</b> 🧪 Je peux vous aider à <b>vous inscrire à un atelier</b> ou répondre à vos questions. Choisissez ci-dessous ou écrivez-moi.");choices(MENU);}
+    else if(!qr.childNodes.length){say("Re-bonjour ! Que puis-je faire pour vous ?");choices(MENU);}
+    setTimeout(function(){inp.focus();},50);
+  }
+  function inscrire(){
+    say("Avec plaisir ! Quel type d’atelier vous intéresse ?");
+    choices([["🧪 Atelier de l’année",function(){names("annee");}],["🎄 Vacances de Noël",function(){names("noel");}],["🎃 Vacances d’Halloween",function(){names("halloween");}],["🎂 Anniversaire",anniv],["🎁 Carte cadeau",cadeau]]);
+  }
+  function names(type){
+    var list=type==="annee"?AT.annee.map(function(x){return x[0];}):VAC[type].map(function(x){return x.n;});
+    say("Quel atelier souhaitez-vous ?"+(type==="annee"?" Ils ont lieu le mercredi à 13 h 30.":""));
+    var c=list.map(function(n){return [n,function(){
+      say("Parfait ! J’ai rempli le formulaire avec « "+esc(n)+" ». Il vous reste à indiquer la date, le nombre de participants et vos coordonnées : l’estimation du tarif s’affichera avant l’envoi. 😊");
+      qr.innerHTML="";setTimeout(function(){goForm(type,n);close();},1100);
+    }];});
+    c.push(["↩ Retour",inscrire]);choices(c);
+  }
+  function tarifs(){
+    say(lines(["<b>Ateliers de l’année</b> : duo parent-enfant 20 €, enfant supplémentaire (3 à 12 ans) 11 €, participant de plus de 12 ans 15 €.","<b>Vacances de Noël</b> : "+VAC.noel.map(function(x){return esc(x.n)+" "+x.d+" €";}).join(", ")+".","<b>Vacances d’Halloween</b> : "+VAC.halloween.map(function(x){return esc(x.n)+" "+x.d+" €";}).join(", ")+".","Prix du duo (1 parent + 1 enfant), puis tarifs enfant et +12 ans dans le formulaire.","<b>Anniversaire</b> : dès 150 € pour 6 participants."]));
+    again();
+  }
+  function horaires(){
+    say(lines(["<b>Ateliers de l’année</b> : tous les mercredis à 13 h 30, sur réservation (1 h à 1 h 30).","<b>Noël</b> : "+VAC.noel.map(function(x){return esc(x.n)+" ("+x.hl+")";}).join(" ; ")+".","<b>Halloween</b> : "+VAC.halloween.map(function(x){return esc(x.n)+" ("+(x.hl||"")+")";}).join(" ; ")+".","<b>Anniversaire</b> : 10 h 30 à 13 h 30 ou 14 h à 17 h, selon la disponibilité de la salle."]));
+    again();
+  }
+  function age(){say("Nos ateliers sont accessibles <b>dès 3 ans</b>. Les enfants de 3 à 11 ans doivent être accompagnés d’au moins un adulte qui participe à l’atelier. Tarifs : enfant jusqu’à 12 ans, « +12 ans » au-delà.");again();}
+  function conditions(){say(lines(["<b>Conditions de réservation</b> : <b>2 participants minimum</b>, les inscriptions individuelles ne sont pas acceptées.","Vous pouvez venir à deux adultes, à deux adolescents, en duo adulte-adolescent, en duo parent-enfant ou en famille (parents, grands-parents, enfants, petits-enfants).","Les enfants de 3 à 11 ans doivent être accompagnés d’au moins un adulte participant à l’atelier."]));again();}
+  function timide(){say("Oui, les ateliers accueillent tous les enfants, y compris les plus timides : petit groupe, manipulations et activités créatives les encouragent à participer progressivement, sans pression. 😊");again();}
+  function ados(){say("Oui ! Les adolescents sont les bienvenus, entre eux, ou avec leurs parents et grands-parents. Les explications sont adaptées à leur âge. Ils paient le tarif « +12 ans ».");again();}
+  function freres(){say("Bien sûr ! Les frères et sœurs sont les bienvenus, ainsi que les parents et les grands-parents : c’est une belle occasion de partager l’expérience en famille.");again();}
+  function creations(){say("Oui, les participants peuvent repartir avec leurs créations lorsqu’elles sont prévues pour être emportées : un souvenir concret de leur expérience. 🧪");again();}
+  function science(){say("Oui, ce sont de vraies expériences ! Nous expliquons les propriétés des ingrédients et les phénomènes observés (gélification, changement de couleur, mousses…), adaptés à l’âge. Les enfants découvrent du matériel de laboratoire et utilisent aussi des ustensiles de cuisine.");again();}
+  function lieu(){say("Les ateliers ont lieu au <b>Nautilus, 20 Rue Jules Verne, 66000 Perpignan</b> (quartier Saint-Martin). Le Wi-Fi est gratuit. <a href=\"#acces\">Voir le plan</a>");again();}
+  function anniv(){
+    say(lines(["🎂 <b>Anniversaire</b> : 150 € pour 6 participants, avec un atelier de cuisine, une activité manuelle et des jeux collectifs, de 10 h 30 à 13 h 30 ou de 14 h à 17 h.","Participant supplémentaire : + 25 €. Boisson offerte ; gâteau et bonbons à la charge des parents.","Thèmes : l’école des petits sorciers, le laboratoire des Petits Chimistes ou le royaume des fées."]));
+    choices([["📝 Remplir la demande d’anniversaire",function(){say("C’est parti, je vous emmène au formulaire !");setTimeout(function(){$("demande-anniversaire").scrollIntoView({behavior:"smooth"});close();},900);}],["↩ Menu",function(){again();}]]);
+  }
+  function cadeau(){say("🎁 Pour offrir un atelier, cochez <b>« Option carte cadeau »</b> en haut du formulaire : la page de paiement du Nautilus s’ouvre. Vous pouvez aussi y aller directement : <a href=\""+PAY+"\" target=\"_blank\" rel=\"noopener\">page de paiement</a>.");again();}
+  function allergies(){say("Indiquez les allergies ou intolérances dans la case <b>« Allergies alimentaires »</b> du formulaire de réservation, pour que Nadine puisse en tenir compte.");again();}
+  function paiement(){say("Vous pouvez régler en ligne sur la page du Nautilus : bouton <b>« Payer en ligne »</b> en bas de la section <a href=\"#paiement\">Réserver</a>.");again();}
+  function duree(){say("Chaque atelier dure entre <b>1 h et 1 h 30</b>. L’anniversaire dure <b>3 heures</b>.");again();}
+  function contact(){say("Vous pouvez joindre Nadine :<br>💬 <a href=\""+WA+"\" target=\"_blank\" rel=\"noopener\">WhatsApp</a> ou 📞 <a href=\"tel:+33751692971\">07 51 69 29 71</a><br>✉️ <a href=\"mailto:nadinaftim@yahoo.fr\">nadinaftim@yahoo.fr</a>");again();}
+  function resa(){say("Les ateliers sont proposés <b>sur réservation</b>, car les places sont limitées. Je peux vous inscrire tout de suite !");inscrire();}
+  var MENU=[["🧪 M’inscrire à un atelier",inscrire],["💶 Tarifs",tarifs],["🕒 Horaires",horaires],["🎂 Anniversaire",anniv],["👶 À partir de quel âge ?",age],["📍 Où ça se passe ?",lieu],["🎁 Carte cadeau",cadeau],["📋 Conditions de réservation",conditions],["📞 Contacter Nadine",contact]];
+  var K=[[/minimum|individuel|\bseule?s?\b|deux participants|combien de personnes|condition|grands?-?parents?/,conditions],[/anniv|fete|gouter|invit/,anniv],[/cadeau|offrir/,cadeau],[/allerg|intoleran|gluten|lactose|arachide/,allergies],[/prix|tarif|combien|cout|euro|budget|cher/,tarifs],[/duree|dure |combien de temps|longtemps/,duree],[/horaire|heure|quand|mercredi|jour|ouvert|date/,horaires],[/age|\bans\b|bebe|tout petit/,age],[/adresse|lieu|nautilus|situe|plan|itineraire|ou se passe|ou ca|ou etes|ou vous/,lieu],[/pay|regl|virement|bancaire/,paiement],[/contact|telephone|appeler|whatsapp|mail|joindre|nadine|parler/,contact],[/\btimide|peur|confiance/,timide],[/\bados?\b|adolescent/,ados],[/frere|soeur|fratrie/,freres],[/creation|repart|emporter|souvenir/,creations],[/scientifique|laboratoire|materiel|experience/,science],[/inscri|reserv|participer|venir|place/,resa]];
+  function ask(t){
+    t=t.trim();if(!t){return;}
+    say(esc(t),"me");var n=norm(t);
+    if(/^(bonjour|salut|coucou|hello|bonsoir)/.test(n)){say("Bonjour ! 😊");again("Comment puis-je vous aider ?");return;}
+    if(/merci/.test(n)){say("Avec plaisir ! À bientôt au laboratoire 🧪");choices(MENU);return;}
+    for(var i=0;i<K.length;i++){if(K[i][0].test(n)){K[i][1]();return;}}
+    say("Je n’ai pas bien compris, mais je peux vous aider avec les sujets ci-dessous. Pour une question plus précise, écrivez à Nadine sur <a href=\""+WA+"\" target=\"_blank\" rel=\"noopener\">WhatsApp</a>.");choices(MENU);
+  }
+  btn.addEventListener("click",open);
+  $("cb-close").addEventListener("click",close);
+  $("cb-send").addEventListener("click",function(){ask(inp.value);inp.value="";});
+  inp.addEventListener("keydown",function(e){if(e.key==="Enter"){e.preventDefault();ask(inp.value);inp.value="";}});
+  document.addEventListener("keydown",function(e){if(e.key==="Escape"&&!panel.hidden){close();}});
+  var ck=$("ck");
+  function adj(){document.documentElement.classList.toggle("cb-up",!!(ck&&!ck.hidden));}
+  if(ck&&window.MutationObserver){new MutationObserver(adj).observe(ck,{attributes:true,attributeFilter:["hidden"]});}
+  adj();
 })();
 </script>
 <div id="ck" class="ck" role="dialog" aria-label="Cookies" hidden>
